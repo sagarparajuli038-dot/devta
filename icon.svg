@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="48%" r="60%">
+      <stop offset="0%" stop-color="#D14924" />
+      <stop offset="65%" stop-color="#9E2B11" />
+      <stop offset="100%" stop-color="#5D1709" />
+    </radialGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FCE38A" />
+      <stop offset="50%" stop-color="#E5B85C" />
+      <stop offset="100%" stop-color="#C68B2C" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#bg)" />
+  <!-- Sacred Lotus Petals -->
+  <path d="M256 122 C282 178 296 226 256 292 C216 226 230 178 256 122 Z" fill="url(#gold)" />
+  <path d="M180 156 C214 196 232 246 226 298 C184 268 164 214 180 156 Z" fill="url(#gold)" opacity="0.92" />
+  <path d="M332 156 C298 196 280 246 286 298 C328 268 348 214 332 156 Z" fill="url(#gold)" opacity="0.92" />
+  <path d="M120 220 C168 232 204 268 216 312 C164 308 130 272 120 220 Z" fill="url(#gold)" opacity="0.85" />
+  <path d="M392 220 C344 232 308 268 296 312 C348 308 382 272 392 220 Z" fill="url(#gold)" opacity="0.85" />
+  <!-- Diya Base & Flame -->
+  <path d="M174 328 Q256 384 338 328 Q256 348 174 328 Z" fill="url(#gold)" />
+  <path d="M256 224 C272 256 276 282 256 302 C236 282 240 256 256 224 Z" fill="#FFF2B2" />
+  <!-- Sacred Bindu -->
+  <circle cx="256" cy="368" r="10" fill="url(#gold)" />
+</svg>
